@@ -1,8 +1,10 @@
 # charge-hub
 
-charge-hub is a Spring Boot / Spring Modulith application for managing EV charging. It brings
-charge-point operators, pricing and charging sessions together behind one platform API.
+charge-hub is a driver-side EV charging platform (eMSP) built with Spring Boot and Spring Modulith.
+Drivers can find chargers, see prices, start and stop charging sessions, and get receipts.
 **Operators, prices and sessions are simulated**: no real operator networks or payments are involved.
+
+**Status:** Work in progress; v1.0 planned for March 2027.
 
 ## Requirements
 
@@ -32,3 +34,7 @@ java -jar apps/platform/target/charge-hub-platform-0.0.1-SNAPSHOT.jar
 ```
 
 Then check health at http://localhost:8080/actuator/health.
+
+## License
+
+Copyright 2026 VietSherlock. Licensed under the [Apache License 2.0](LICENSE).
