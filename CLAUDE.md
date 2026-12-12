@@ -76,8 +76,6 @@ Run from the repo root.
 - Run `./mvnw verify` before saying a task is done, and show the result.
   If it fails, say so; do not hide or skip tests.
 - Show the diff and wait for my approval before committing.
-- Commit messages follow Conventional Commits (`feat:`, `fix:`, `test:`, `docs:`,
-  `build:`, `refactor:`, `chore:`).
 - After each finished task, add one line to `AI-LOG.md`: date, task, what you changed,
   what I corrected.
 - If a version, API or behaviour is uncertain, check the official docs instead of guessing,

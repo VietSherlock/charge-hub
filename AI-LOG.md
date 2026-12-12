@@ -1,2 +1,3 @@
 date | task | changes | my corrections
 2026-12-12 | review CLAUDE.md, add AI-LOG.md, enable virtual threads, add ModularityTests | CLAUDE.md fixes (JUnit 6, test name, contract-first marked later), application.yaml, ModularityTests.java | kept the virtual-threads line in CLAUDE.md and enabled the setting instead; set the contract-first timing (Jan 2027)
+2026-12-12 | move commit convention into a skill | added .claude/skills/commit-message/SKILL.md (Conventional Commits 1.0.0 + commitlint config-conventional, 11 types); removed the convention line from CLAUDE.md | chose the 11 commitlint types over the original 7, a project-level skill, no pointer in CLAUDE.md
