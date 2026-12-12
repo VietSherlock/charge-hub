@@ -21,6 +21,9 @@ out/
 .env.*
 !.env.example
 
+### Claude Code (personal settings) ###
+.claude/settings.local.json
+
 ### Spring Initializr ###
 HELP.md
 

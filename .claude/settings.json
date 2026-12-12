@@ -1,4 +1,18 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw test)",
+      "Bash(./mvnw verify)",
+      "Bash(./mvnw -pl apps/platform *)",
+      "Bash(git status)",
+      "Bash(git diff *)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./**/.env)"
+    ]
+  },
   "hooks": {
     "PostToolUse": [
       {
