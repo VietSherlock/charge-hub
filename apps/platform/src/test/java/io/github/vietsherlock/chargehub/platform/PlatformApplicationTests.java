@@ -1,4 +1,4 @@
-package io.github.vietlnn.chargehub.platform;
+package io.github.vietsherlock.chargehub.platform;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

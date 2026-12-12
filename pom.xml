@@ -10,7 +10,7 @@
         <relativePath/>
     </parent>
 
-    <groupId>io.github.vietlnn</groupId>
+    <groupId>io.github.vietsherlock</groupId>
     <artifactId>charge-hub</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>

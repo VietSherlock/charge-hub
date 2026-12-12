@@ -1,4 +1,4 @@
-package io.github.vietlnn.chargehub.platform;
+package io.github.vietsherlock.chargehub.platform;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
