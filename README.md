@@ -25,6 +25,17 @@ apps/platform/     charge-hub-platform: the Spring Boot application
 .\mvnw.cmd verify      # Windows PowerShell
 ```
 
+## Development setup
+
+Java code is formatted with [Spotless](https://github.com/diffplug/spotless) (Palantir Java Format);
+`./mvnw verify` fails on unformatted code. Enable the pre-commit hook once per clone; it formats
+staged Java files before each commit:
+
+```bash
+git config core.hooksPath .githooks
+./mvnw spotless:apply  # format everything by hand
+```
+
 ## Run
 
 ```bash

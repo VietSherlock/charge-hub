@@ -34,6 +34,7 @@ Run from the repo root.
 
 - Build and all tests: `./mvnw verify` (Windows PowerShell: `.\mvnw.cmd verify`)
 - One module: `./mvnw -pl apps/platform verify`
+- Format code: `./mvnw spotless:apply`
 - Run the app: `./mvnw -pl apps/platform spring-boot:run`
 - Health check: http://localhost:8080/actuator/health
 

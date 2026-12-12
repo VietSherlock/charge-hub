@@ -1,0 +1,29 @@
+#!/bin/sh
+# Formats staged Java files with Spotless (Palantir Java Format) and re-stages them.
+# Enable once per clone: git config core.hooksPath .githooks
+
+files=$(git diff --cached --name-only --diff-filter=ACMR -- '*.java')
+[ -z "$files" ] && exit 0
+
+# Formatting a partially staged file and re-adding it would commit the unstaged changes too.
+partial=$(git diff --name-only -- $files)
+if [ -n "$partial" ]; then
+    echo "pre-commit: these files have unstaged changes; stage or stash them first:" >&2
+    echo "$partial" >&2
+    exit 1
+fi
+
+# spotlessFiles takes comma-separated regexes matched against absolute paths (\ on Windows).
+patterns=""
+for f in $files; do
+    p=".*[\\\\/]$(printf '%s' "$f" | sed -e 's/\./\\./g' -e 's#/#[\\\\/]#g')"
+    patterns="${patterns:+$patterns,}$p"
+done
+
+cd "$(git rev-parse --show-toplevel)" || exit 1
+if ! ./mvnw -q spotless:apply "-DspotlessFiles=$patterns"; then
+    echo "pre-commit: spotless:apply failed; commit aborted." >&2
+    exit 1
+fi
+
+git add -- $files
