@@ -46,7 +46,7 @@ Run from the repo root.
 - **Money** is `BigDecimal` with a currency, never `double`. Round each line to cents with
   `RoundingMode.HALF_UP`. In JSON, money is `{"amount":"12.34","currency":"EUR"}`.
   Prices are stored before VAT, together with the VAT rate.
-- **Contract-first API** (from the REST weeks, Jan 2027; `api/openapi.yaml` and
+- **Contract-first API** (from the REST weeks, Feb 2027; `api/openapi.yaml` and
   OpenAPI Generator don't exist yet)**:** change `api/openapi.yaml` first, then generate the interfaces
   (OpenAPI Generator, `interfaceOnly`) and implement them. Never hand-write an endpoint
   that is not in the spec.

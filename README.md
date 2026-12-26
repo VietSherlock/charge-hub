@@ -4,7 +4,7 @@ charge-hub is a driver-side EV charging platform (eMSP) built with Spring Boot a
 Drivers can find chargers, see prices, start and stop charging sessions, and get receipts.
 **Operators, prices and sessions are simulated**: no real operator networks or payments are involved.
 
-**Status:** Work in progress; v1.0 planned for March 2027.
+**Status:** Work in progress; v1.0 planned for May 2027.
 
 ## Requirements
 
