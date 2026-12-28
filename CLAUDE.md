@@ -12,13 +12,15 @@ are simulated. Charger locations will later come from the Bundesnetzagentur regi
 - Java 25, Spring Boot 4.2 (Spring Framework 7.1), Maven multi-module with the Maven Wrapper
 - Spring Modulith 2.2 (modular monolith; events between modules)
 - Spring MVC on virtual threads, Jackson 3
-- Coming later, do not add yet: PostgreSQL/PostGIS, Flyway, JPA, Keycloak, Kafka, Spring AI
+- Spring AI 2.1 (MCP server starter, only in `apps/mcp-server`)
+- Coming later, do not add yet: PostgreSQL/PostGIS, Flyway, JPA, Keycloak, Kafka
 
 ## Layout
 
 ```
 pom.xml                 parent pom: Boot parent, version properties, BOMs
 apps/platform/          charge-hub-platform, the Spring Boot application
+apps/mcp-server/        charge-hub-mcp-server, a separate Spring Boot MCP server (stdio)
 api/                    (later) openapi.yaml, the source of truth for the driver API
 docs/adr/               (later) architecture decision records
 ```
