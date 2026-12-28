@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: charge-hub-mcp-server
+  main:
+    # stdout carries the JSON-RPC messages: no banner, no web server, no console logging
+    banner-mode: "off"
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        stdio: true
+        name: charge-hub
+        type: SYNC
+
+logging:
+  pattern:
+    console: ""
+  file:
+    name: ${java.io.tmpdir}/charge-hub-mcp.log
