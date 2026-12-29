@@ -46,6 +46,11 @@ java -jar apps/platform/target/charge-hub-platform-0.0.1-SNAPSHOT.jar
 
 Then check health at http://localhost:8080/actuator/health.
 
+```bash
+# run mcp-server inspector
+npx @modelcontextprotocol/inspector java -jar apps/mcp-server/target/charge-hub-mcp.jar
+```
+
 ## License
 
 Copyright 2026 VietSherlock. Licensed under the [Apache License 2.0](LICENSE).
