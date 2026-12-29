@@ -1,0 +1,36 @@
+{
+  "operators": [
+    {"id": "ABC", "name": "ABC Charge"},
+    {"id": "VOLT", "name": "Volt Stations"},
+    {"id": "NORD", "name": "Nord Energy"}
+  ],
+  "locations": [
+    {"id": "L1", "name": "Marienplatz Garage", "operatorId": "ABC", "lat": 48.1374, "lon": 11.5755},
+    {"id": "L2", "name": "Sendling Park", "operatorId": "ABC", "lat": 48.1180, "lon": 11.5450},
+    {"id": "L3", "name": "Central Station", "operatorId": "NORD", "lat": 48.1402, "lon": 11.5586},
+    {"id": "L4", "name": "Olympic Park", "operatorId": "NORD", "lat": 48.1755, "lon": 11.5518},
+    {"id": "L5", "name": "East Station", "operatorId": "VOLT", "lat": 48.1270, "lon": 11.6045},
+    {"id": "L6", "name": "Trade Fair", "operatorId": "VOLT", "lat": 48.1350, "lon": 11.6980}
+  ],
+  "tariffs": [
+    {"id": "T1", "perKwh": "0.75", "perMinute": "0.12", "perSession": "0.00", "vatPercent": "19"},
+    {"id": "T2", "perKwh": "0.59", "perMinute": "0.00", "perSession": "1.00", "vatPercent": "19"}
+  ],
+  "evses": [
+    {"id": "DE*ABC*E0001", "locationId": "L1", "tariffId": "T1", "connector": "CCS", "maxKw": 200, "status": "AVAILABLE", "minutesAgo": 1, "failFirstCall": false},
+    {"id": "DE*ABC*E0002", "locationId": "L1", "tariffId": "T1", "connector": "CCS", "maxKw": 200, "status": "CHARGING", "minutesAgo": 2, "failFirstCall": false},
+    {"id": "DE*ABC*E0003", "locationId": "L2", "tariffId": "T1", "connector": "CCS", "maxKw": 50, "status": "AVAILABLE", "minutesAgo": 3, "failFirstCall": false},
+    {"id": "DE*ABC*E0004", "locationId": "L2", "tariffId": "T1", "connector": "CHADEMO", "maxKw": 50, "status": "AVAILABLE", "minutesAgo": 1, "failFirstCall": false},
+    {"id": "DE*NORD*E0005", "locationId": "L3", "tariffId": "T2", "connector": "CCS", "maxKw": 300, "status": "AVAILABLE", "minutesAgo": 4, "failFirstCall": false},
+    {"id": "DE*NORD*E0006", "locationId": "L3", "tariffId": "T2", "connector": "CCS", "maxKw": 150, "status": "CHARGING", "minutesAgo": 1, "failFirstCall": false},
+    {"id": "DE*NORD*E0007", "locationId": "L4", "tariffId": "T2", "connector": "CCS", "maxKw": 150, "status": "OUT_OF_ORDER", "minutesAgo": 5, "failFirstCall": false},
+    {"id": "DE*VOLT*E0008", "locationId": "L5", "tariffId": "T2", "connector": "CCS", "maxKw": 150, "status": "AVAILABLE", "minutesAgo": 25, "failFirstCall": false},
+    {"id": "DE*VOLT*E0009", "locationId": "L5", "tariffId": "T2", "connector": "CCS", "maxKw": 150, "status": "AVAILABLE", "minutesAgo": 2, "failFirstCall": true},
+    {"id": "DE*VOLT*E0010", "locationId": "L6", "tariffId": "T2", "connector": "CCS", "maxKw": 100, "status": "AVAILABLE", "minutesAgo": 1, "failFirstCall": false}
+  ],
+  "vehicles": [
+    {"id": "fast-car", "driverId": "driver-1", "connector": "CCS", "avgDcKw": 200},
+    {"id": "slow-car", "driverId": "driver-1", "connector": "CCS", "avgDcKw": 50},
+    {"id": "other-car", "driverId": "driver-2", "connector": "CCS", "avgDcKw": 100}
+  ]
+}
