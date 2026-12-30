@@ -3,6 +3,7 @@ package io.github.vietsherlock.chargehub.mcp;
 import java.io.IOException;
 import java.io.InputStream;
 import java.time.Instant;
+import java.util.List;
 import java.util.Optional;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
@@ -28,6 +29,12 @@ public class ChargeStore {
 
     public Optional<ChargeData.Evse> evse(String id) {
         return data.evses().stream().filter(e -> e.id().equals(id)).findFirst();
+    }
+
+    public List<ChargeData.Evse> getEvsesByLocationId(String locationId) {
+        return data.evses().stream()
+                .filter(e -> e.locationId().equals(locationId))
+                .toList();
     }
 
     public ChargeData.Tariff tariff(String id) {
