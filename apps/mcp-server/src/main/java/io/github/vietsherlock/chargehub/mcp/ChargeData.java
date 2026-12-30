@@ -1,4 +1,4 @@
-package io.github.vietsherlock.chargehub.mcpserver.mcp;
+package io.github.vietsherlock.chargehub.mcp;
 
 import java.math.BigDecimal;
 import java.util.List;

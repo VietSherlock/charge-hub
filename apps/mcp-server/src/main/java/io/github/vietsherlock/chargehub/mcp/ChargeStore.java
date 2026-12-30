@@ -1,4 +1,4 @@
-package io.github.vietsherlock.chargehub.mcpserver.mcp;
+package io.github.vietsherlock.chargehub.mcp;
 
 import java.io.IOException;
 import java.io.InputStream;

@@ -1,4 +1,4 @@
-package io.github.vietsherlock.chargehub.mcpserver;
+package io.github.vietsherlock.chargehub.mcp;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
