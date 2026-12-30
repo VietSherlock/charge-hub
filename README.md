@@ -6,6 +6,18 @@ Drivers can find chargers, see prices, start and stop charging sessions, and get
 
 **Status:** Work in progress; v1.0 planned for May 2027.
 
+## Domain terms
+
+| Term | Meaning |
+|------|---------|
+| Operator (CPO) | Charge point operator: the company that runs the charging stations. |
+| eMSP | E-mobility service provider: the driver-facing side, working across many operators. charge-hub is an eMSP, not an operator. |
+| Location | A site where an operator has chargers. |
+| EVSE | Electric Vehicle Supply Equipment: one charging point, charging one car at a time. |
+| EVSE ID | `<CC>*<OperatorID>*E<id>`, for example `DE*ABC*E0001` (country, operator, charging point). |
+| Tariff | The price of charging: per kWh, per minute and per session, before VAT. |
+| OCPI | Open Charge Point Interface: the protocol CPOs and eMSPs use to exchange data. |
+
 ## Requirements
 
 - JDK 25
